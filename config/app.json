@@ -1,6 +1,13 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "AUDIVRA",
+  "packageName": "com.web2apk.audivracqu7",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "camera",
+    "video",
+    "audio",
+    "location",
+    "wake_lock"
+  ]
 }

@@ -1,0 +1,7 @@
+AUDIVRA
+
+1. Ekstrak ZIP, lalu unggah SEMUA file ke hosting statis (HTTPS).
+2. Info pembuat diubah di bagian PEMBUAT dalam index.html.
+3. Background: taruh gambar bernama banner.jpg di samping index.html.
+4. Perlu internet untuk font dan pustaka cadangan.
+5. Lagu tersimpan per browser. Lagu dari versi Claude dipindah lewat cadangan ZIP.
